@@ -1,0 +1,2 @@
+# AI-Based-Violence-and-Non-Violence-Image-Classification-Using-Convolutional-Neural-Networks-CNN-1
+Here's a 3-line version:  > A CNN-based image classifier that detects violence vs non-violence, built using transfer learning with MobileNetV2. Trained on the Kaggle "Real Life Violence Situations" dataset, it achieves ~87% validation accuracy. Deployed as a real-time Streamlit web app for image upload and prediction with confidence scores.
